@@ -1,0 +1,30 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env/
+
+# Data files (large)
+data/*.csv
+data/*.db
+creditcard.csv
+
+# Model artifacts (large binary files)
+models/*.joblib
+
+# Output visualizations (large images)
+outputs/*.png
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# IDE/editor settings
+.vscode/
+.idea/
